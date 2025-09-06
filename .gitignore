@@ -1,0 +1,9 @@
+# Environment file
+.env
+
+# Composer vendor folder
+/vendor/
+
+# OS files
+.DS_Store
+Thumbs.db
